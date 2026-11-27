@@ -1,0 +1,1 @@
+{"description":"One Line, No Deadline Met — a single original funny excuse for a missed deadline, written to /output/entry.txt","license":"MIT","main":"main.ts","name":"markk-no-deadline-met","scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
